@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b23">
+<meta name="description" content="Vikash Prasad Lodh — Vision of Lumbini. A personal platform for leadership, development, ideas, and public service.">
+<title>Vikash Prasad Lodh | Vision of Lumbini</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --green: #102b23;
+  --green2: #194538;
+  --gold: #d5b878;
+  --cream: #f7f5ef;
+  --white: #ffffff;
+  --text: #24352e;
+  --muted: #78837d;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:'DM Sans', sans-serif;
+  background:var(--cream);
+  color:var(--text);
+}
+a { text-decoration:none; color:inherit; }
+.container { width:min(1120px,90%); margin:auto; }
+
+nav {
+  position:sticky;
+  top:0;
+  z-index:99;
+  background:rgba(16,43,35,.97);
+  backdrop-filter:blur(10px);
+  padding:17px 0;
+}
+.nav-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+.brand {
+  color:white;
+  font-weight:700;
+  letter-spacing:1px;
+  font-size:15px;
+}
+.brand span { color:var(--gold); }
+.nav-links {
+  display:flex;
+  gap:24px;
+  align-items:center;
+  color:#e7eee9;
+  font-size:13px;
+}
+.nav-links a:hover { color:var(--gold); }
+.menu-btn {
+  display:none;
+  color:white;
+  font-size:25px;
+  cursor:pointer;
+  background:none;
+  border:0;
+}
+
+.hero {
+  background:linear-gradient(135deg,#102b23,#1c4939);
+  color:white;
+  min-height:650px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+}
+.hero:before {
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  border:1px solid rgba(213,184,120,.18);
+  border-radius:50%;
+  right:-150px;
+  top:70px;
+}
+.hero:after {
+  content:"";
+  position:absolute;
+  width:350px;
+  height:350px;
+  border:1px solid rgba(213,184,120,.12);
+  border-radius:50%;
+  right:-75px;
+  top:145px;
+}
+.hero-content { padding:90px 0; position:relative; z-index:2; }
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:11px;
+  margin-bottom:25px;
+}
+.hero h1 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(43px,7vw,82px);
+  line-height:1.07;
+  font-weight:600;
+  max-width:800px;
+}
+.hero h1 span { color:var(--gold); }
+.hero-sub {
+  color:#d7e3dc;
+  margin-top:24px;
+  max-width:520px;
+  font-size:17px;
+  line-height:1.8;
+}
+.hero-tag {
+  margin-top:34px;
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:3px;
+}
+.buttons { display:flex; gap:12px; margin-top:35px; flex-wrap:wrap; }
+.btn {
+  display:inline-block;
+  padding:14px 22px;
+  border-radius:3px;
+  font-size:13px;
+  font-weight:600;
+}
+.btn-gold { background:var(--gold); color:var(--green); }
+.btn-outline { border:1px solid #ffffff65; color:white; }
+
+section { padding:85px 0; }
+.section-label {
+  text-transform:uppercase;
+  color:#a4894d;
+  letter-spacing:3px;
+  font-size:11px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,4vw,48px);
+  color:var(--green);
+  margin-bottom:22px;
+}
+.section-intro {
+  max-width:700px;
+  color:#64736b;
+  line-height:1.9;
+  font-size:15px;
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+.about-box {
+  background:var(--green);
+  min-height:340px;
+  padding:45px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.about-box:before {
+  content:"V";
+  font-family:'Playfair Display',serif;
+  position:absolute;
+  font-size:300px;
+  color:#ffffff08;
+  top:-65px;
+  right:-15px;
+}
+.about-box .small {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:12px;
+}
+.about-box h3 {
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  margin-top:14px;
+  position:relative;
+}
+.about-text p {
+  line-height:1.9;
+  color:#68766f;
+  font-size:15px;
+  margin-bottom:16px;
+}
+
+.vision {
+  background:#eeece4;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:40px;
+}
+.card {
+  background:white;
+  padding:28px;
+  border:1px solid #e7e5dc;
+  transition:.25s;
+}
+.card:hover { transform:translateY(-4px); }
+.card .number {
+  color:#b39758;
+  font-size:12px;
+  letter-spacing:2px;
+}
+.card h3 {
+  font-family:'Playfair Display',serif;
+  color:var(--green);
+  font-size:23px;
+  margin:17px 0 12px;
+}
+.card p {
+  color:#718078;
+  font-size:14px;
+  line-height:1.8;
+}
+
+.statement {
+  background:var(--green);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+.statement .quote {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(26px,4vw,43px);
+  max-width:850px;
+  margin:auto;
+  line-height:1.5;
+}
+.statement span { color:var(--gold); }
+
+.articles-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+  margin-top:35px;
+}
+.article {
+  padding:28px;
+  border:1px solid #e5e3dc;
+  background:white;
+}
+.article small {
+  color:#a4894d;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+.article h3 {
+  font-family:'Playfair Display',serif;
+  font-size:23px;
+  color:var(--green);
+  margin:15px 0;
+}
+.article p { color:#748078; line-height:1.8; font-size:14px; }
+
+.contact {
+  background:#eeece4;
+}
+.contact-box {
+  background:var(--green);
+  padding:45px;
+  color:white;
+}
+.contact-box h2 {
+  font-family:'Playfair Display',serif;
+  font-size:36px;
+  margin-bottom:18px;
+}
+.contact-box p {
+  color:#d4e0d8;
+  line-height:1.8;
+  max-width:650px;
+}
+.contact-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+.contact-links a {
+  border:1px solid #ffffff50;
+  padding:12px 18px;
+  font-size:13px;
+}
+.contact-links a:hover {
+  color:var(--gold);
+  border-color:var(--gold);
+}
+
+footer {
+  background:#0a1d17;
+  color:#b9c8c0;
+  padding:30px 0;
+  font-size:12px;
+}
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+}
+footer strong { color:white; }
+footer .gold { color:var(--gold); }
+
+@media(max-width:760px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    left:0; right:0; top:60px;
+    background:#102b23;
+    flex-direction:column;
+    padding:25px;
+    gap:22px;
+  }
+  .nav-links.open { display:flex; }
+  .menu-btn { display:block; }
+  .hero { min-height:570px; }
+  .hero-content { padding:75px 0; }
+  .hero h1 { font-size:48px; }
+  .hero-sub { font-size:15px; }
+  section { padding:65px 0; }
+  .about-grid { grid-template-columns:1fr; gap:30px; }
+  .about-box { min-height:260px; }
+  .cards { grid-template-columns:1fr; }
+  .articles-grid { grid-template-columns:1fr; }
+  .contact-box { padding:30px 24px; }
+  .contact-box h2 { font-size:30px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a class="brand" href="#home">VIKASH PRASAD <span>LODH</span></a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#vision" onclick="closeMenu()">Vision</a>
+      <a href="#thoughts" onclick="closeMenu()">Thoughts</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="container hero-content">
+    <div class="eyebrow">Personal Platform · Public Vision</div>
+    <h1>Vikash Prasad<br><span>Lodh.</span></h1>
+    <p class="hero-sub">
+      A vision rooted in possibility. A commitment to progress.
+      A future shaped by ideas, people, and purpose.
+    </p>
+    <div class="hero-tag">VISION OF LUMBINI</div>
+    <div class="buttons">
+      <a href="#vision" class="btn btn-gold">Explore My Vision</a>
+      <a href="#about" class="btn btn-outline">About Me</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-box">
+      <div class="small">IDENTITY · IDEAS · PURPOSE</div>
+      <h3>Beyond words.<br>Into action.</h3>
+    </div>
+    <div class="about-text">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">A journey of ideas and purpose.</h2>
+      <p>
+        I am Vikash Prasad Lodh. This platform is a space to share my thoughts,
+        aspirations, public perspectives, and vision for the future of Lumbini.
+      </p>
+      <p>
+        I believe meaningful progress begins when we listen to people, understand
+        challenges, and turn ideas into practical action.
+      </p>
+      <p>
+        This is a journey of learning, dialogue, responsibility, and building a
+        better future together.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="vision" id="vision">
+  <div class="container">
+    <div class="section-label">Vision of Lumbini</div>
+    <h2 class="section-title">Progress with purpose.</h2>
+    <p class="section-intro">
+      A vision for a stronger, more inclusive, prosperous, and opportunity-driven
+      Lumbini—where development reaches people and potential becomes reality.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="number">01 / OPPORTUNITY</div>
+        <h3>Youth & Employment</h3>
+        <p>Building pathways for skills, entrepreneurship, employment, and meaningful opportunities for young people.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">02 / HUMAN DEVELOPMENT</div>
+        <h3>Education & Skills</h3>
+        <p>Supporting accessible education, practical learning, technology, and skills for the next generation.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">03 / HERITAGE</div>
+        <h3>Tourism & Culture</h3>
+        <p>Strengthening Lumbini's identity through heritage, sustainable tourism, culture, and global recognition.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">04 / INFRASTRUCTURE</div>
+        <h3>Connected Communities</h3>
+        <p>Promoting better roads, public spaces, connectivity, and infrastructure for everyday life.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">05 / INNOVATION</div>
+        <h3>Digital Governance</h3>
+        <p>Encouraging transparency, accessible public information, digital services, and accountable institutions.</p>
+      </div>
+
+      <div class="card">
+        <div class="number">06 / SUSTAINABILITY</div>
+        <h3>Clean & Green Lumbini</h3>
+        <p>Advancing cleanliness, environmental protection, sustainable urban development, and a healthier community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="container">
+    <div class="section-label">A belief that guides me</div>
+    <p class="quote">
+      “Development is not only about building places.
+      It is about <span>building possibilities</span> for people.”
+    </p>
+  </div>
+</section>
+
+<section id="thoughts">
+  <div class="container">
+    <div class="section-label">Ideas · Perspectives · Dialogue</div>
+    <h2 class="section-title">Articles & Thoughts</h2>
+    <p class="section-intro">
+      A place for public ideas, reflections, local issues, development discussions,
+      and perspectives on the future.
+    </p>
+
+    <div class="articles-grid">
+      <div class="article">
+        <small>DEVELOPMENT</small>
+        <h3>Rethinking Development</h3>
+        <p>Development should be measured not only by what we build, but by how people's lives improve.</p>
+      </div>
+      <div class="article">
+        <small>YOUTH & FUTURE</small>
+        <h3>The Power of Young People</h3>
+        <p>The energy, ideas, and participation of youth can become a powerful force for social progress.</p>
+      </div>
+      <div class="article">
+        <small>LUMBINI</small>
+        <h3>A Vision Beyond Heritage</h3>
+        <p>Lumbini can connect its historic significance with innovation, opportunity, sustainability, and a future of shared prosperity.</p>
+      </div>
+      <div class="article">
+        <small>PUBLIC SERVICE</small>
+        <h3>Listening Before Leading</h3>
+        <p>Good leadership begins with listening, understanding people's needs, and accepting responsibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <div class="section-label">Connect · Communicate · Collaborate</div>
+      <h2>Let's move forward.</h2>
+      <p>
+        Ideas become stronger through conversation. This platform is open for dialogue,
+        constructive suggestions, collaboration, and shared perspectives on the future of Lumbini.
+      </p>
+      <div class="contact-links">
+        <a href="#home">Back to Top ↑</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div><strong>Vikash Prasad Lodh</strong><br><span class="gold">VISION OF LUMBINI</span></div>
+    <div>Ideas · People · Progress</div>
+    <div>© <span id="year"></span> Vikash Prasad Lodh</div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function closeMenu() {
+  document.getElementById('navLinks').classList.remove('open');
+}
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
