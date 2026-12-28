@@ -4,12 +4,6 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123b2b">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="VIKASH">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="app-icon-192.png">
   <meta name="description" content="Official personal website of Vikash Prasad Lodh and the Vision Lumbini development framework for Lumbini Sanskritik Municipality, Rupandehi, Nepal.">
   <title>Vikash Prasad Lodh | Vision Lumbini</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +43,7 @@
         <div class="hero-note"><span class="note-line"></span><span data-en="Presented by" data-np="प्रस्तुतकर्ता">Presented by</span> <strong>विकास प्रसाद लोध</strong></div>
       </div>
       <div class="hero-portrait-wrap">
-        <div class="portrait-frame"><img src="vikash-prasad-lodh.webp" alt="Portrait of Vikash Prasad Lodh"></div>
+        <div class="portrait-frame"><img src="assets/vikash-prasad-lodh.webp" alt="Portrait of Vikash Prasad Lodh"></div>
         <div class="portrait-caption"><span class="caption-dot"></span><span data-en="VISION · SERVICE · PROGRESS" data-np="दृष्टि · सेवा · प्रगति">VISION · SERVICE · PROGRESS</span></div>
         <div class="hero-stamp">LUMBINI<br><small>NEPAL</small></div>
       </div>
@@ -129,14 +123,5 @@
 
   <dialog id="agendaDialog" class="agenda-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close">×</button><div id="dialogContent"></div></dialog>
   <script src="script.js"></script>
-  <script>
-    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-      window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./service-worker.js").catch(error => {
-          console.error("App offline setup could not be registered:", error);
-        });
-      });
-    }
-  </script>
 </body>
 </html>
