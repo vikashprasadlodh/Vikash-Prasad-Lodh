@@ -1,1 +1,361 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Articles, publications, research papers and development policy documents by Vikash Prasad Lodh.">
+  <title>Articles and Research | Vikash Prasad Lodh</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .ar-hero {
+      background: #123b2b;
+      color: #faf9f5;
+      padding: 90px 24px 80px;
+      text-align: center;
+    }
+
+    .ar-hero .eyebrow {
+      color: #d4b16a;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .ar-hero h1 {
+      color: #faf9f5;
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .ar-hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #e6e8e2;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .ar-main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 24px 85px;
+    }
+
+    .ar-section {
+      margin-bottom: 65px;
+      scroll-margin-top: 100px;
+    }
+
+    .ar-heading {
+      font-family: Georgia, serif;
+      font-size: 32px;
+      color: #123b2b;
+      margin: 0 0 12px;
+    }
+
+    .ar-intro {
+      color: #647168;
+      max-width: 700px;
+      margin: 0 0 28px;
+      line-height: 1.8;
+    }
+
+    .ar-card {
+      background: #fff;
+      border: 1px solid #e8e5dc;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 5px 20px rgba(18, 59, 43, 0.05);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .ar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(18, 59, 43, 0.10);
+    }
+
+    .ar-card-label {
+      color: #a7833d;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .ar-card h3 {
+      color: #123b2b;
+      font-family: Georgia, serif;
+      font-size: 23px;
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
+
+    .ar-card p {
+      color: #68736b;
+      line-height: 1.75;
+      margin: 0 0 22px;
+    }
+
+    .ar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .ar-button {
+      display: inline-block;
+      background: #123b2b;
+      color: #fff !important;
+      padding: 11px 21px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background .2s ease;
+    }
+
+    .ar-button:hover {
+      background: #285640;
+    }
+
+    .ar-button-gold {
+      background: #a7833d;
+    }
+
+    .ar-button-gold:hover {
+      background: #896a2e;
+    }
+
+    .ar-article {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .ar-article-content {
+      max-width: 680px;
+    }
+
+    .ar-policy {
+      background: #123b2b;
+      border-radius: 14px;
+      padding: 42px;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .ar-policy .ar-card-label {
+      color: #d4b16a;
+    }
+
+    .ar-policy h3 {
+      color: #fff;
+      font-family: Georgia, serif;
+      font-size: 30px;
+      line-height: 1.4;
+      margin: 8px 0 12px;
+    }
+
+    .ar-policy p {
+      color: #e0e8e1;
+      line-height: 1.8;
+      max-width: 650px;
+      margin: 0;
+    }
+
+    .ar-policy .ar-button {
+      background: #d4b16a;
+      color: #123b2b !important;
+      white-space: nowrap;
+    }
+
+    .ar-footer {
+      background: #0c2e22;
+      color: #dce4dc;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .ar-footer a {
+      color: #d4b16a;
+      text-decoration: none;
+    }
+
+    .ar-back {
+      display: inline-block;
+      color: #d4b16a;
+      text-decoration: none;
+      margin-top: 28px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .ar-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ar-hero {
+        padding: 65px 20px;
+      }
+
+      .ar-main {
+        padding: 45px 18px 60px;
+      }
+
+      .ar-heading {
+        font-size: 28px;
+      }
+
+      .ar-policy {
+        padding: 28px 23px;
+      }
+
+      .ar-policy h3 {
+        font-size: 25px;
+      }
+
+      .ar-card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="ar-hero">
+    <div class="eyebrow">Vikash Prasad Lodh</div>
+    <h1>Articles &amp; Research</h1>
+    <p>
+      Ideas, research, publications and policy perspectives
+      focused on Lumbini, sustainable development, society
+      and the future of our communities.
+    </p>
+    <a href="index.html" class="ar-back">← Back to Home</a>
+  </header>
+
+  <main class="ar-main">
+
+    <!-- ARTICLES SECTION -->
+    <section class="ar-section">
+      <div class="ar-card ar-article">
+        <div class="ar-article-content">
+          <div class="ar-card-label">Writing & Publications</div>
+          <h3>Articles &amp; Publications</h3>
+          <p>
+            Explore published articles, public perspectives,
+            social commentary and writings on development,
+            politics, society and Lumbini.
+          </p>
+        </div>
+        <a href="articles.html" class="ar-button">
+          Explore Articles →
+        </a>
+      </div>
+    </section>
+
+    <!-- RESEARCH SECTION -->
+    <section class="ar-section">
+      <div class="ar-card-label">Ideas, Studies & Perspectives</div>
+      <h2 class="ar-heading">Research</h2>
+      <p class="ar-intro">
+        Selected research and policy-oriented studies addressing
+        important development priorities and opportunities.
+      </p>
+
+      <div class="ar-grid">
+
+        <article class="ar-card">
+          <div class="ar-card-label">Research Paper 01</div>
+          <h3>Green Tourism in Lumbini</h3>
+          <p>
+            Exploring sustainable tourism, environmental
+            responsibility and opportunities for local communities.
+          </p>
+          <a href="documents/green_tourism_vikash.pdf"
+             target="_blank" rel="noopener"
+             class="ar-button">
+            View Research →
+          </a>
+        </article>
+
+        <article class="ar-card">
+          <div class="ar-card-label">Research Paper 02</div>
+          <h3>Youth Empowerment</h3>
+          <p>
+            Understanding youth participation, leadership,
+            opportunities and their role in social transformation.
+          </p>
+          <a href="documents/youth_empowerment_vikash.pdf"
+             target="_blank" rel="noopener"
+             class="ar-button">
+            View Research →
+          </a>
+        </article>
+
+        <article class="ar-card">
+          <div class="ar-card-label">Research Paper 03</div>
+          <h3>Impact of Tourism</h3>
+          <p>
+            Examining tourism's economic, social and cultural
+            impact, with attention to local development.
+          </p>
+          <a href="documents/Impact_of_toursim_vikash.pdf"
+             target="_blank" rel="noopener"
+             class="ar-button">
+            View Research →
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FIVE YEAR PLAN SECTION -->
+    <section class="ar-section">
+      <div class="ar-policy">
+        <div>
+          <div class="ar-card-label">Development Vision & Policy</div>
+          <h3>My 5-Year Plan for Lumbini</h3>
+          <p>
+            A development-oriented policy vision outlining
+            priorities, strategic direction and a roadmap for
+            building a more prosperous, inclusive and sustainable
+            Lumbini.
+          </p>
+        </div>
+
+        <a href="documents/vision_lumbini_5year_policy_vikash.pdf"
+           target="_blank" rel="noopener"
+           class="ar-button ar-button-gold">
+          View 5-Year Plan →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ar-footer">
+    <p>© 2026 Vikash Prasad Lodh. All Rights Reserved.</p>
+    <p>
+      <a href="index.html">Home</a>
+      &nbsp; | &nbsp;
+      <a href="articles.html">Articles &amp; Publications</a>
+    </p>
+  </footer>
+
+</body>
+</html>
